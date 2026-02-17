@@ -1,0 +1,21 @@
+/*- Id (ID)
+  - Nombre (string)
+  - Descripcion (string)
+  - Precio (decimal)
+  - Stock (int)
+  - FechaCreacion (datetime)
+  - Activo (bool)
+*/
+namespace InventoryManagment.Models.Entities
+{
+  public class Producto
+  {
+    public int Id { get; set; }
+    public string? Nombre { get; set; } = "";
+    public string Descripcion { get; set; } = string.Empty;
+    public decimal Precio { get; set; }
+    public int Stock { get; set; }
+    public DateTime Fecha { get; set; }
+    public bool Activo { get; set; }
+  }
+}
